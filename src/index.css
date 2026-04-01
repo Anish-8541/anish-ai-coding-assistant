@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 230 35% 7%;
+    --foreground: 210 40% 92%;
+
+    --card: 230 30% 10%;
+    --card-foreground: 210 40% 92%;
+
+    --popover: 230 30% 10%;
+    --popover-foreground: 210 40% 92%;
+
+    --primary: 174 80% 50%;
+    --primary-foreground: 230 35% 7%;
+
+    --secondary: 230 25% 15%;
+    --secondary-foreground: 210 40% 85%;
+
+    --muted: 230 20% 14%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 270 60% 60%;
+    --accent-foreground: 210 40% 95%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 230 20% 18%;
+    --input: 230 20% 18%;
+    --ring: 174 80% 50%;
+
+    --radius: 0.75rem;
+
+    --editor-bg: 230 25% 9%;
+    --editor-line: 230 20% 22%;
+    --editor-gutter: 215 15% 40%;
+    --action-bg: 230 25% 12%;
+    --action-border: 230 20% 20%;
+    --action-hover: 230 25% 16%;
+    --suggestion-bg: 230 30% 8%;
+    --output-bg: 230 28% 10%;
+
+    --sidebar-background: 230 30% 10%;
+    --sidebar-foreground: 210 40% 92%;
+    --sidebar-primary: 174 80% 50%;
+    --sidebar-primary-foreground: 230 35% 7%;
+    --sidebar-accent: 230 25% 15%;
+    --sidebar-accent-foreground: 210 40% 92%;
+    --sidebar-border: 230 20% 18%;
+    --sidebar-ring: 174 80% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
